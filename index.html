@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <meta name="description" content="Portfolio personnel : profil, parcours, projets, compétences et expériences.">
+    <meta name="theme-color" content="#030014">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/valorant">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- ── Barre du haut : nom à gauche, bouton à droite ── -->
+    <header class="top-bar">
+        <a href="#home" class="nav-brand" aria-label="Retour à l'accueil">
+            <span class="nav-brand-name"></span>Shell<span class="nav-brand-accent">MGA</span>
+        </a>
+        <a href="#contact" class="nav-hire">
+            <span>Embauchez-moi</span>
+        </a>
+    </header>
+
+    <!-- ── Floating Navbar ── -->
+    <nav class="site-nav" id="siteNav">
+        <div class="nav-pill">
+            <span class="nav-indicator" id="navIndicator"></span>
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fa-solid fa-house nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <i class="fa-solid fa-user nav-icon"></i>
+                <span class="nav-label">À propos</span>
+            </a>
+            <a href="#projects" class="nav-link" data-section="projects">
+                <i class="fa-solid fa-code nav-icon"></i>
+                <span class="nav-label">Projets</span>
+            </a>
+            <a href="#skills" class="nav-link" data-section="skills">
+                <i class="fa-solid fa-layer-group nav-icon"></i>
+                <span class="nav-label">Compétences</span>
+            </a>
+            <a href="#experience" class="nav-link" data-section="experience">
+                <i class="fa-solid fa-briefcase nav-icon"></i>
+                <span class="nav-label">Avis</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <i class="fa-solid fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ── Preloader: Boot Sequence ── -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-particles" id="preloaderParticles"></div>
+
+        <!-- Branding -->
+        <div class="preloader-brand">
+            <div class="preloader-brand-main">
+                <span class="preloader-brand-name">RUTH SHELSY</span><span class="preloader-brand-accent">MOUENGA</span>
+            </div>
+            <div class="preloader-brand-subtitle">
+                <span class="subtitle-line"></span>
+                <span>Portfolio</span>
+                <span class="subtitle-line"></span>
+            </div>
+        </div>
+
+        <!-- Sleek Loading Bar -->
+        <div class="preloader-sleek-track">
+            <div class="preloader-sleek-fill" id="preloaderSleekFill"></div>
+        </div>
+
+        <!-- Cycling Tagline -->
+        <div class="preloader-tagline">
+            <span class="tagline-word" style="--w:0">Profil.</span>
+            <span class="tagline-word" style="--w:1">Projets.</span>
+            <span class="tagline-word" style="--w:2">Compétences.</span>
+            <span class="tagline-word" style="--w:3">Avis.</span>
+            <span class="tagline-word" style="--w:3">Conctact.</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="background-container">
+        <canvas id="bg-canvas"></canvas>
+
+    </div>
+
+    <!-- ══ 1. ACCUEIL ══ -->
+    <main class="hero" id="home">
+
+        <div class="floating-icon icon-top-left">
+            <i class="fa-solid fa-code"></i>
+        </div>
+        <div class="floating-icon icon-top-right">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="floating-icon icon-bottom-left">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div class="floating-icon icon-bottom-right">
+            <i class="fa-regular fa-lightbulb"></i>
+        </div>
+
+        <div class="content-wrapper">
+            <figure class="photo-circle">
+                <!-- Remplace "photo-accueil.svg" par ta photo (carrée de préférence) -->
+                <img src="portfolio_assets\photo-accueil.jpg" alt="Photo de profil" width="600" height="600"
+                    decoding="async">
+            </figure>
+            <p class="sub-title">Vous voilà enfin ! <br><br> Le monde me connais sous le nom de</span>
+            <h1 class="main-title">
+                <span class="sr-only">RUTH SHELSY MOUENGA - RUTH SHELSY MOUENGA</span>
+                <span class="purple-text" id="typing-text" aria-hidden="true">RUTH SHELSY MOUENGA</span>
+            </h1>
+            <p class="year">ENSEMBLE, CRÉONS L'UNIVERS DE DEMAIN</p>
+        </div>
+    </main>
+
+    <!-- ══ 2. À PROPOS ══ -->
+    <section class="about-section" id="about">
+        <div class="glass-card scroll-reveal">
+            <div class="about-layout">
+                <figure class="about-photo">
+                    <!-- Remplace "photo-apropos.svg" par ta photo (dans portfolio_assets/) -->
+                    <img src="portfolio_assets\photo-apropos.jpg" alt="Photo de profil" width="600" height="750"
+                        loading="lazy" decoding="async">
+                </figure>
+                <div class="about-content">
+                    <h2>Qui suis-je ?</h2>
+                    <p>
+                        Je suis étudiante en informatique de gestion, avec un intérêt particulier pour la création, l'analyse et la conception de solutions numériques. J'aime comprendre comment les choses fonctionnent, explorer différentes possibilités et trouver des façons concrètes de donner forme à mes idées.
+                        <br><br>À la croisée de l'informatique et de la gestion, je m'intéresse autant aux aspects techniques qu'à la réflexion qui précède la réalisation d'un projet : comprendre un besoin, structurer les idées et imaginer une solution cohérente. À travers mes projets académiques, je développe progressivement ma capacité à passer de la réflexion à la réalisation.
+                        <br><br>Pour moi, créer ne consiste pas simplement à produire quelque chose, mais à partir d'une idée, lui donner une direction et construire quelque chose qui a du sens.                      
+                        <br><br>Curieuse et désireuse d'apprendre, je souhaite continuer à approfondir mes compétences et à acquérir une expérience concrète afin de construire progressivement mon parcours professionnel dans le domaine du numérique.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <!-- ══ 3. PROJETS ══ -->
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">Projets Académiques</h2>
+        <br>
+        <div class="experience-grid">
+
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Académique</span>
+                    </div>
+                    <div class="experience-date">JANIER 2026</div>
+                </div>
+                <h3>Système de Gestion de la Relation Client - CUSTOMER LINKER</h3>
+                <p>Customer Linker est une plateforme de GRC (Gestion de la Relation Client) nouvelle génération, spécialement conçue pour le marché gabonais et africain. Ce projet, développé avec les technologies PHP, CSS et MySQL, capable d'analyser et de segmenter les clients selon la méthode RFM (Récence, Fréquence, Montant). La plateforme propose des fonctionnalités avancées telles que des algorithmes prédictifs pour anticiper les comportements d'achat, la détection des clients à risque, ainsi que l'automatisation de campagnes marketing et de relances personnalisées. Adaptée aux réalités locales (prise en charge du FCFA, conformité RGPD), elle vise à aider les entreprises africaines à optimiser leur relation client et à booster leur croissance grâce à des insights en temps réel, comme en témoigne son interface web moderne et intuitive.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">PHP</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">DeepSeek</span>
+                    <span class="tech-chip">MySql</span>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Entrepreneurial</span>
+                    </div>
+                    <div class="experience-date">NOVEMBRE 2026</div>
+                </div>
+                <h3>La Ngori du Tchop</h3>
+                <p>"Le Ngori du Tchop" est un projet de création d'entreprise dans le secteur de la restauration, élaboré par moi et mon équipe d'étudiants de l'INSG dans le cadre de notre licence professionnelle. Ce projet entrepreneurial vise à répondre à la demande quotidienne d'alimentation en proposant des repas de qualité, accessibles financièrement et adaptés aux habitudes de consommation locales. L'objectif est de démontrer la viabilité économique du projet et de mettre en pratique les connaissances acquises en gestion, en analyse stratégique et en gestion financière pour transformer une idée en une activité pérenne dans un environnement concurrentiel.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Word</span>
+                    <span class="tech-chip">Execel</span>
+                    <span class="tech-chip">Le sphinx</span>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Entrepreneurial</span>
+                    </div>
+                    <div class="experience-date">NOVEMBRE 2026</div>
+                </div>
+                <h3>Projet de buanderie universitaire</h3>
+                <p>Le projet de Buanderie Universitaire est une initiative entrepreneuriale réalisée dans le cadre du cours de Management de Projet à l'INSG. Il consiste à créer un service de buanderie de proximité au sein du campus de l'Université Omar Bongo (UOB), afin de faciliter la vie quotidienne des étudiants en leur offrant une solution pratique pour la gestion de leur linge. Ce projet est structuré comme un véritable plan d'affaires académique. Il définit clairement le concept, l'organisation de l'équipe et les objectifs du service, sous la supervision de Dr NSI ELLA et de Mr ANGOUNOU ONDO Merlin Archange Raphaël. Ce projet illustre la volonté des étudiants de répondre à un besoin concret du campus tout en appliquant les principes de gestion de projet et d'entrepreneuriat.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Word</span>
+                    <span class="tech-chip">Excel</span>
+                    <span class="tech-chip">Google Forms</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <!-- ══ 4. COMPÉTENCES ══ -->
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">Compétences</h2>
+
+        <div class="skill-filters" id="skillFilters">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="techniques">Techniques</button>
+            <button class="filter-btn" data-filter="methodologiques">Méthodologiques</button>
+            <button class="filter-btn" data-filter="organisationnelles">Organisationnelles</button>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+
+            <div class="skill-card" data-category="techniques">
+                <i class="fa-solid fa-code"></i>
+                <span>Burautique</span>
+            </div>
+            <div class="skill-card" data-category="techniques">
+                <i class="fa-solid fa-code"></i>
+                <span>Développement Web Partiel</span>
+            </div>
+            <div class="skill-card" data-category="techniques">
+                <i class="fa-solid fa-code"></i>
+                <span>Programmation partiel</span>
+            </div>
+            <div class="skill-card" data-category="methodologiques">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Analyse des besoins et résolution de problèmes.</span>
+            </div>
+            <div class="skill-card" data-category="methodologiques">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Gestion suivi de projets à l'aide d'indicateurs (KPI)</span>
+            </div>
+            <div class="skill-card" data-category="methodologiques">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>...</span>
+            </div>
+            <div class="skill-card" data-category="organisationnelles">
+                <i class="fa-solid fa-people-group"></i>
+                <span>Travail en équipe et collaboration</span>
+            </div>
+            <div class="skill-card" data-category="organisationnelles">
+                <i class="fa-solid fa-people-group"></i>
+                <span>Coordination et répartition des tâches</span>
+            </div>
+            <div class="skill-card" data-category="organisationnelles">
+                <i class="fa-solid fa-people-group"></i>
+                <span>Organisation et suivi des activités d'un projet</span>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <!-- ══ 5. PARCOURS ET EXPÉRIENCES ══ -->
+    <section class="projects-section" id="experience">
+        <h2 class="section-title">CE QUE DISENT LES COLLEGUES</h2>
+        <figure class="photo-arch">
+            <!-- Remplace "photo-parcours.svg" par ta photo (portrait de préférence) -->
+            <img src="portfolio_assets\photo-parcours.jpeg" alt="Photo de parcours" width="600" height="750"
+                loading="lazy" decoding="async">
+        </figure>
+        <div class="timeline">
+            <div class="timeline-line">
+                <div class="timeline-progress"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <div class="project-tag">FANGUINOVENY Daniel</div>
+                    <h3>DÉLÉGUÉ DE CLASSE</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        « C'est une personne qui sait s'impliquer dans le travail et qui apporte ses idées aux projets de groupe. Elle fait preuve de sérieux et cherche toujours à comprendre ce qu'elle entreprend. »<br><br>
+                    </p>
+                </div>
+                <div class="timeline-date">CONNAISSANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <div class="project-tag">HOUGNI Adéola</div>
+                    <h3>AMIE PROCHE</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        « Elle a une créativité excessive surtout lorsqu'il est question des travaux sur Word. Ses pages de garde font souvent des jaloux. Pour moi, elle devrais se lancer dans le design informatique avec L'UX et L'UI. »<br><br>
+                        
+                    </p>
+                </div>
+                <div class="timeline-date">AVENIR</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">03</div>
+                <div class="timeline-content">
+                    <div class="project-tag">BEKALE Abraham</div>
+                    <h3>COLLEGUE</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        « Shelsy n'apprécie ni les incohérences ni la nonchalance dans le travail. À l'image d'un félin, elle possède un tempérament affirmé : elle observe, jauge les situations et passe à l'action avec détermination. Exigeante envers elle-même comme envers les autres, elle n'hésite pas à remettre en question les idées et les raisonnements lorsqu'elle estime qu'ils méritent d'être approfondis. »<br><br>
+                        
+                    </p>
+                </div>
+                <div class="timeline-date">PERSONNALITÉ</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-panel">
+            <figure class="photo-hex">
+                <!-- Remplace "photo-contact.svg" par ta photo (carrée de préférence) -->
+                <img src="portfolio_assets\photo-contact.jpg" alt="Photo de contact" width="600" height="600"
+                    loading="lazy" decoding="async">
+            </figure>
+            <div class="contact-links">
+                <p class="contact-intro">D'inconnus à Opportunités</p>
+                <!-- Place ton CV dans portfolio_assets/ sous le nom CV.pdf (ou change le lien) -->
+                <a href="portfolio_assets/CV.pdf" target="_blank" rel="noopener noreferrer" download class="contact-link">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span class="contact-link-text"><strong>Mon CV</strong><small>Télécharger le PDF</small></span>
+                </a>
+                <a href="https://www.linkedin.com/in/ruth-shelsy-8a8174365?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                    class="contact-link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span class="contact-link-text"><strong>LinkedIn</strong><small>Contactez-moi</small></span>
+                </a>
+                <a href="mailto:ruthshelsylady@gmail.com" class="contact-link">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span class="contact-link-text"><strong>Email</strong><small>Conctatez-moi</small></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <footer class="footer">
+        <div class="footer-grid">
+
+            <!-- Marque + disponibilité -->
+            <div class="footer-col footer-about">
+                <h2 class="footer-logo">Ruth Shelsy <span class="purple-text">MOUENGA</span></h2>
+                <p class="footer-tagline">Créer est ma passion</p>
+                <p class="footer-status"><span class="status-dot"></span>Disponible pour stage / alternance / emploi</p>
+                <a href="#contact" class="nav-hire footer-hire">
+                    <span>Embauchez-moi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="footer-col" aria-label="Navigation du pied de page">
+                <h3 class="footer-heading">Navigation</h3>
+                <ul class="footer-list">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#experience">Avis</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Coordonnées -->
+            <div class="footer-col">
+                <h3 class="footer-heading">Contact</h3>
+                <ul class="footer-list footer-contact-list">
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:ruthshelsylady@gmail.com">Email</a></li>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+241 74 34 17 45">+241 74 34 17 45</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Libreville, GABON</span></li>
+                    <li><i class="fa-solid fa-file-pdf"></i><a href="portfolio_assets/CV.pdf" target="_blank" rel="noopener noreferrer" download>Télécharger mon CV</a></li>
+                </ul>
+            </div>
+
+            <!-- Réseaux -->
+            <div class="footer-col">
+                <h3 class="footer-heading">Retrouvez-moi</h3>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/ruth-shelsy-8a8174365?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                        class="social-link linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/codex-purple" target="_blank" rel="noopener noreferrer"
+                        class="social-link github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:ruthshelsylady@gmail.com" class="social-link email" aria-label="Email"><i
+                            class="fa-solid fa-envelope"></i></a>
+                </div>
+                <p class="footer-note">Une question, un projet, une opportunité ? Écrivez-moi, je réponds rapidement.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ruth Shelsy MOUENGA. Tous droits réservés. <span class="footer-sep">·</span>
+                <a href="#" class="footer-legal">Mentions légales</a></p>
+            <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="3d_background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
